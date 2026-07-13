@@ -2,6 +2,10 @@
 title: Uppdrag & Rykten
 ---
 
+## Inför nästa session
+
+- [[Inför nästa session]] — snabb koll innan ni börjar spela
+
 ## Pågående uppdrag
 
 - [[Hitta Lejonet]] — djungeln växer okontrollerat, Lejonet har tystnat

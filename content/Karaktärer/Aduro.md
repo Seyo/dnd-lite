@@ -20,6 +20,8 @@ En drakkindad trollkarl med ett genuint intresse för att lösa problem med eld.
 
 Samlar på skallar — målet är att smida ett par **episka axelpads**.
 
+Kallad "Prins Aduro" av vakterna i [[Solporten]] — se [[Dragonborn-imperiet]] för myten om den försvunna prinsen.
+
 ## Förmågor
 
 - **Eldboll / Blå flamma** *(passiv, 14d-tärning, +1d4 skada)* — uppgraderad eld sedan level up i [[Session 2 — Från Klippan till Vargarnas Glänta|Session 2]]. Kräver ingen kraftkristall

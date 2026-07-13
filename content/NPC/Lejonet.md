@@ -22,4 +22,4 @@ Budbäraren från [[Solporten]] rapporterade i [[Session 7 — Lerbad, rökridå
 |---|---|---|
 | **Vargen ([[Ulf]])** | Urskogen | Återfick sin kraft i Session 6 |
 | **Lejonet** | Djungeln | Försvunnen — tyst sedan en tid |
-| **Skorpionen** | Öknen i söder | Okänd |
+| **[[Skorpionen]]** | Öknen i söder | Okänd — möjligen delaktig i [[Dragonborn-imperiet|imperiets fall]] |
